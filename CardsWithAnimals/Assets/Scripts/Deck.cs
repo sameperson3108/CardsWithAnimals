@@ -6,8 +6,8 @@ public class Deck : MonoBehaviour
     public List<Card> _cards = new List<Card>();
     public Sprite[] _cardSprites;
 
-    private string[] _suits = { "Черви", "Бубны", "Пики", "Крести" };
-    private string[] _ranks = { "6", "7", "8", "9", "10", "Валет", "Дама", "Король", "Туз" };
+    private string[] _suits = { "Красный", "Желтый", "Зеленый", "Синий" };
+    private string[] _ranks = { "1", "2", "3", "4", "5", "6", "7", "8", "9" };
 
     private void Awake()
     {
